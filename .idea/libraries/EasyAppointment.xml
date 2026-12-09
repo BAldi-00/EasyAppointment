@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="EasyAppointment">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/EasyAppointment.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
